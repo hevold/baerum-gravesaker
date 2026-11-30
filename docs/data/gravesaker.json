@@ -556,6 +556,20 @@
     "scraped_date": "2026-04-20T05:51:55.282936"
   },
   {
+    "id": "26/497",
+    "sakstittel": "Lekkasje på privat vannledning",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Lillehagveien",
+    "entreprenor": "STAKE & GRAVE SERVICE AS",
+    "start": "30.11.2026",
+    "slutt": "11.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549017",
+    "lat": 59.8991277,
+    "lon": 10.5321993,
+    "status": "pågår",
+    "scraped_date": "2026-11-30T05:03:05.744848"
+  },
+  {
     "id": "26/495",
     "sakstittel": "3064 Storøya varmesentral",
     "arbeidstype": "Gravearbeid",
@@ -568,6 +582,20 @@
     "lon": 10.6153267,
     "status": "pågår",
     "scraped_date": "2026-11-26T05:02:39.990234"
+  },
+  {
+    "id": "26/494",
+    "sakstittel": "Tanumkroken 19, 1341 Slependen",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Tanumkroken",
+    "entreprenor": "GRAVERE AS",
+    "start": "30.11.2026",
+    "slutt": "31.05.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/548851",
+    "lat": 59.886346,
+    "lon": 10.4758492,
+    "status": "pågår",
+    "scraped_date": "2026-11-30T05:03:05.744848"
   },
   {
     "id": "26/492",
