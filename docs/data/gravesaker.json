@@ -850,6 +850,20 @@
     "scraped_date": "2026-11-16T05:03:14.411847"
   },
   {
+    "id": "26/474",
+    "sakstittel": "Graving i offentlig vei for EL",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Åsterudsletta",
+    "entreprenor": "GRAVERE AS",
+    "start": "30.11.2026",
+    "slutt": "01.05.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/548142",
+    "lat": 59.9213631,
+    "lon": 10.5488833,
+    "status": "pågår",
+    "scraped_date": "2026-12-01T05:03:29.371000"
+  },
+  {
     "id": "26/473",
     "sakstittel": "Åsløkklia 7  -  30145 Viken Fiber",
     "arbeidstype": "Gravearbeid",
