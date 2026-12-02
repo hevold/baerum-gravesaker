@@ -542,6 +542,20 @@
     "scraped_date": "2026-04-14T15:41:55.877016"
   },
   {
+    "id": "26/501",
+    "sakstittel": "26108 VA Gravsbekken etappe 2 - Hans Burums vei",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Hans Burums vei, Nadderduveien",
+    "entreprenor": "ANLEGG ØST ENTREPRENØR AS",
+    "start": "01.12.2026",
+    "slutt": "31.01.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549166",
+    "lat": 59.9235116,
+    "lon": 10.5908122,
+    "status": "pågår",
+    "scraped_date": "2026-12-02T05:02:58.587879"
+  },
+  {
     "id": "26/50",
     "sakstittel": "Bankveien 20 - stolpeskift",
     "arbeidstype": "Gravearbeid",
@@ -610,6 +624,20 @@
     "lon": 10.6310105,
     "status": "pågår",
     "scraped_date": "2026-11-24T05:02:27.855219"
+  },
+  {
+    "id": "26/491",
+    "sakstittel": "Tjernsrudveien 20",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Tjernsrudveien",
+    "entreprenor": "T.F. MASKIN AS",
+    "start": "01.12.2026",
+    "slutt": "31.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/548728",
+    "lat": 59.9166734,
+    "lon": 10.6039268,
+    "status": "pågår",
+    "scraped_date": "2026-12-02T05:02:58.587879"
   },
   {
     "id": "26/490",
