@@ -584,6 +584,20 @@
     "scraped_date": "2026-11-30T05:03:05.744848"
   },
   {
+    "id": "26/496",
+    "sakstittel": "Bryn Skolevei",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Bryn skolevei",
+    "entreprenor": "RØNAAS ENTREPRENØR AS",
+    "start": "03.12.2026",
+    "slutt": "29.01.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549006",
+    "lat": 59.9209584,
+    "lon": 10.4940786,
+    "status": "pågår",
+    "scraped_date": "2026-12-03T05:03:14.391420"
+  },
+  {
     "id": "26/495",
     "sakstittel": "3064 Storøya varmesentral",
     "arbeidstype": "Gravearbeid",
@@ -3142,6 +3156,20 @@
     "lon": 10.6154535,
     "status": "pågår",
     "scraped_date": "2026-04-14T15:41:55.877016"
+  },
+  {
+    "id": "26/309",
+    "sakstittel": "John Strandruds vei,Avallssug Fase3",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "John Strandruds vei",
+    "entreprenor": "BRØDRENE DOKKEN AS",
+    "start": "03.12.2026",
+    "slutt": "15.01.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/543362",
+    "lat": 59.9023183,
+    "lon": 10.6181469,
+    "status": "pågår",
+    "scraped_date": "2026-12-03T05:03:14.391420"
   },
   {
     "id": "26/308",
