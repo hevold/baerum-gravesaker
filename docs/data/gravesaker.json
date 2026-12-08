@@ -556,6 +556,20 @@
     "scraped_date": "2026-12-07T05:02:57.883110"
   },
   {
+    "id": "26/504",
+    "sakstittel": "Almelien 27 - ny lysstolpe",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Almelien",
+    "entreprenor": "VØYEN GRAVESERVICE AS",
+    "start": "02.12.2026",
+    "slutt": "18.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549289",
+    "lat": 59.9338834,
+    "lon": 10.6177747,
+    "status": "pågår",
+    "scraped_date": "2026-12-08T05:02:29.158727"
+  },
+  {
     "id": "26/501",
     "sakstittel": "26108 VA Gravsbekken etappe 2 - Hans Burums vei",
     "arbeidstype": "Gravearbeid",
