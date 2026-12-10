@@ -542,6 +542,48 @@
     "scraped_date": "2026-04-14T15:41:55.877016"
   },
   {
+    "id": "26/514",
+    "sakstittel": "Vestmarkveien VAKT  & BEREDSKAP",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Vestmarkveien",
+    "entreprenor": "KIM STEINSHOLT AS",
+    "start": "10.12.2026",
+    "slutt": "16.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549562",
+    "lat": 59.8830779,
+    "lon": 10.4722524,
+    "status": "pågår",
+    "scraped_date": "2026-12-10T05:03:23.982939"
+  },
+  {
+    "id": "26/512",
+    "sakstittel": "Grunnboring Ramstadåsveien",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Ramstadåsveien",
+    "entreprenor": "Arne Olav Lund A/S",
+    "start": "10.12.2026",
+    "slutt": "22.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549524",
+    "lat": 59.9063189,
+    "lon": 10.5694991,
+    "status": "pågår",
+    "scraped_date": "2026-12-10T05:03:23.982939"
+  },
+  {
+    "id": "26/510",
+    "sakstittel": "Etablering av bom for Bærum Kommune",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Kleivveien",
+    "entreprenor": "SWARCO NORGE AS",
+    "start": "10.12.2026",
+    "slutt": "12.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549498",
+    "lat": 59.9129659,
+    "lon": 10.5861878,
+    "status": "pågår",
+    "scraped_date": "2026-12-10T05:03:23.982939"
+  },
+  {
     "id": "26/506",
     "sakstittel": "Neslia",
     "arbeidstype": "Gravearbeid",
