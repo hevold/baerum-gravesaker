@@ -570,6 +570,20 @@
     "scraped_date": "2026-12-10T05:03:23.982939"
   },
   {
+    "id": "26/511",
+    "sakstittel": "Grunnboring Halvorsensvei",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Halvorsens vei",
+    "entreprenor": "Arne Olav Lund A/S",
+    "start": "10.12.2026",
+    "slutt": "22.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549511",
+    "lat": 59.8985112,
+    "lon": 10.5475357,
+    "status": "pågår",
+    "scraped_date": "2026-12-11T05:03:28.779807"
+  },
+  {
     "id": "26/510",
     "sakstittel": "Etablering av bom for Bærum Kommune",
     "arbeidstype": "Gravearbeid",
@@ -582,6 +596,20 @@
     "lon": 10.5861878,
     "status": "pågår",
     "scraped_date": "2026-12-10T05:03:23.982939"
+  },
+  {
+    "id": "26/509",
+    "sakstittel": "Ny busslomme Gamle Lommedalsvei",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Gamle Lommedalsvei",
+    "entreprenor": "HOLE GRAVESERVICE AS",
+    "start": "23.11.2026",
+    "slutt": "21.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549484",
+    "lat": 59.9303488,
+    "lon": 10.4951481,
+    "status": "pågår",
+    "scraped_date": "2026-12-11T05:03:28.779807"
   },
   {
     "id": "26/506",
