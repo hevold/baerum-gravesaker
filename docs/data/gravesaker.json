@@ -612,6 +612,34 @@
     "scraped_date": "2026-12-11T05:03:28.779807"
   },
   {
+    "id": "26/508",
+    "sakstittel": "Grunnundersøkelser Riiser-Larsens vei",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Riiser-Larsens vei",
+    "entreprenor": "NORCONSULT BORETEKNIKK AS",
+    "start": "14.12.2026",
+    "slutt": "29.01.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549441",
+    "lat": 59.9069092,
+    "lon": 10.6129035,
+    "status": "pågår",
+    "scraped_date": "2026-12-14T05:03:01.951973"
+  },
+  {
+    "id": "26/507",
+    "sakstittel": "Grunnundersøkelser Kleivveien",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Kleivveien",
+    "entreprenor": "NORCONSULT BORETEKNIKK AS",
+    "start": "14.12.2026",
+    "slutt": "29.01.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549439",
+    "lat": 59.9129659,
+    "lon": 10.5861878,
+    "status": "pågår",
+    "scraped_date": "2026-12-14T05:03:01.951973"
+  },
+  {
     "id": "26/506",
     "sakstittel": "Neslia",
     "arbeidstype": "Gravearbeid",
