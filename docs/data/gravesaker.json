@@ -696,6 +696,20 @@
     "scraped_date": "2026-04-20T05:51:55.282936"
   },
   {
+    "id": "26/499",
+    "sakstittel": "Beskjæring - Bryn Alle",
+    "arbeidstype": "Arbeidstillatelse",
+    "veinavn": "Gamle Lommedalsvei",
+    "entreprenor": "NORSK TREFELLING AS",
+    "start": "16.12.2026",
+    "slutt": "18.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549044",
+    "lat": 59.9132746,
+    "lon": 10.4779863,
+    "status": "pågår",
+    "scraped_date": "2026-12-16T05:02:27.382718"
+  },
+  {
     "id": "26/497",
     "sakstittel": "Lekkasje på privat vannledning",
     "arbeidstype": "Gravearbeid",
