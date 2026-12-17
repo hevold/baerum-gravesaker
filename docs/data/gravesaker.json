@@ -542,6 +542,34 @@
     "scraped_date": "2026-04-14T15:41:55.877016"
   },
   {
+    "id": "26/517",
+    "sakstittel": "Paul Smelters vei 2 _ Vannlekkasje",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Paul Smelters vei",
+    "entreprenor": "BÆRUM KOMMUNE",
+    "start": "30.11.2026",
+    "slutt": "30.06.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549663",
+    "lat": 59.9263995,
+    "lon": 10.4916439,
+    "status": "pågår",
+    "scraped_date": "2026-12-17T05:02:23.233715"
+  },
+  {
+    "id": "26/516",
+    "sakstittel": "Tjernsrudplass_Vannlekkasje",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Tjernsrud plass",
+    "entreprenor": "BÆRUM KOMMUNE",
+    "start": "05.12.2026",
+    "slutt": "30.06.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549655",
+    "lat": 59.9205158,
+    "lon": 10.6105337,
+    "status": "pågår",
+    "scraped_date": "2026-12-17T05:02:23.233715"
+  },
+  {
     "id": "26/514",
     "sakstittel": "Vestmarkveien VAKT  & BEREDSKAP",
     "arbeidstype": "Gravearbeid",
