@@ -570,6 +570,20 @@
     "scraped_date": "2026-12-17T05:02:23.233715"
   },
   {
+    "id": "26/515",
+    "sakstittel": "R-Utemiljø - Jonsokveien",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Jonsokveien",
+    "entreprenor": "SAFEROAD TRAFFIC AS",
+    "start": "17.12.2026",
+    "slutt": "01.05.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549572",
+    "lat": 59.9065982,
+    "lon": 10.5946977,
+    "status": "pågår",
+    "scraped_date": "2026-12-18T05:02:08.497999"
+  },
+  {
     "id": "26/514",
     "sakstittel": "Vestmarkveien VAKT  & BEREDSKAP",
     "arbeidstype": "Gravearbeid",
@@ -582,6 +596,20 @@
     "lon": 10.4722524,
     "status": "pågår",
     "scraped_date": "2026-12-10T05:03:23.982939"
+  },
+  {
+    "id": "26/513",
+    "sakstittel": "Strøm/VA til ny bolig",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Dagaliveien",
+    "entreprenor": "LIER ANLEGG AS",
+    "start": "18.12.2026",
+    "slutt": "23.12.2026",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549546",
+    "lat": 59.9170712,
+    "lon": 10.5985794,
+    "status": "pågår",
+    "scraped_date": "2026-12-18T05:02:08.497999"
   },
   {
     "id": "26/512",
