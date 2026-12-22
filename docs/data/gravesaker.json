@@ -542,6 +542,20 @@
     "scraped_date": "2026-04-14T15:41:55.877016"
   },
   {
+    "id": "26/523",
+    "sakstittel": "Ekeberglia 5 _ Vannlekkasje",
+    "arbeidstype": "Gravearbeid",
+    "veinavn": "Ekeberglia",
+    "entreprenor": "BÆRUM KOMMUNE",
+    "start": "18.12.2026",
+    "slutt": "30.06.2027",
+    "kilde_url": "https://baerum.gravearbeider.no/soknad/view/549926",
+    "lat": 59.911299,
+    "lon": 10.5714402,
+    "status": "pågår",
+    "scraped_date": "2026-12-22T05:02:32.580855"
+  },
+  {
     "id": "26/517",
     "sakstittel": "Paul Smelters vei 2 _ Vannlekkasje",
     "arbeidstype": "Gravearbeid",
